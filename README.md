@@ -110,7 +110,7 @@ Identifiers are **names used to identify variables, functions, classes, modules,
 Example:
 
 ```python
-name = "Parikshit"
+name = "Arnav"
 age = 20
 ```
 
@@ -205,7 +205,7 @@ Example:
 
 ```python
 x = 10
-name = "Parikshit"
+name = "Arnav"
 ```
 
 ### Common Data Types
@@ -298,7 +298,7 @@ class Student:
 Create object:
 
 ```python
-s1 = Student("Parikshit", 20)
+s1 = Student("Arnav", 20)
 ```
 
 ---
@@ -348,14 +348,14 @@ class Student:
 Usage:
 
 ```python
-s1 = Student("Parikshit")
+s1 = Student("Arnav")
 s1.greet()
 ```
 
 Output:
 
 ```
-Hello Parikshit
+Hello Arnav
 ```
 
 ---
@@ -543,14 +543,14 @@ class Student:
     def display(self):
         print(self.name, self.age)
 
-s1 = Student("Parikshit", 20)
+s1 = Student("Arnav", 20)
 s1.display()
 ```
 
 Output:
 
 ```
-Parikshit 20
+Arnav 20
 ```
 
 ---
